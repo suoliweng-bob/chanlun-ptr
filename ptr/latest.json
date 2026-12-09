@@ -1,0 +1,227 @@
+{
+ "gen_time": "2026-12-25 21:42:02",
+ "asof": "20261225",
+ "ver": 1,
+ "src": "chanlun-phone/push_to_pc",
+ "tables": {
+  "board.json": {
+   "url": "board.json",
+   "md5": "4f73e5179e588ebdbf8a920129e5f428",
+   "bytes": 131401
+  },
+  "boardflow.json": {
+   "url": "boardflow.json",
+   "md5": "ce591b7b61e7eb59024d64095fe8f4c7",
+   "bytes": 19757,
+   "asof": "20261225"
+  },
+  "boardflow_hist.json": {
+   "url": "boardflow_hist.json",
+   "md5": "17e5b5517eaae95030aa2cebd2a7b82a",
+   "bytes": 66459
+  },
+  "boardhot.json": {
+   "url": "boardhot.json",
+   "md5": "a60533f0fe8055f0d0a2a9dcc325a43e",
+   "bytes": 57752,
+   "asof": "20261225"
+  },
+  "bucket_alpha.json": {
+   "url": "bucket_alpha.json",
+   "md5": "76ba0c82dba4ed4aa67f0a815171fff4",
+   "bytes": 12914
+  },
+  "bucket_alpha_strict.json": {
+   "url": "bucket_alpha_strict.json",
+   "md5": "7d4a0b8085bdd2a7f6e2ac2cc314a144",
+   "bytes": 13046
+  },
+  "chain.json": {
+   "url": "chain.json",
+   "md5": "bc8d619ee049d03c7e1fb2c6dad30ad4",
+   "bytes": 1221
+  },
+  "cyb_next.json": {
+   "url": "cyb_next.json",
+   "md5": "c8a39529292c3104bec2e4178b2de2ad",
+   "bytes": 9756
+  },
+  "demon_pool.json": {
+   "url": "demon_pool.json",
+   "md5": "c69d33b4c40b195691f6e46ae8dcd9d2",
+   "bytes": 19465
+  },
+  "idx.json": {
+   "url": "idx.json",
+   "md5": "377e3afadca5819649e30d5bd55b1864",
+   "bytes": 926
+  },
+  "intraday.json": {
+   "url": "intraday.json",
+   "md5": "e897586ad27504a6355cffb575762b2c",
+   "bytes": 296
+  },
+  "lcb.json": {
+   "url": "lcb.json",
+   "md5": "5e5e15e71e08da3ddb2625ccda2ba1a9",
+   "bytes": 4063,
+   "asof": "20261127"
+  },
+  "lhb.json": {
+   "url": "lhb.json",
+   "md5": "671202f4e29a7a301c9b1ae37179b26c",
+   "bytes": 51821,
+   "asof": "2026-12-25"
+  },
+  "lhb5.json": {
+   "url": "lhb5.json",
+   "md5": "9ed25fbfff53e1831843d3fdf80e81a5",
+   "bytes": 104862,
+   "asof": "20261225"
+  },
+  "low_next.json": {
+   "url": "low_next.json",
+   "md5": "e501de49a4f5b2366537ea690370b552",
+   "bytes": 7580
+  },
+  "maxexp.json": {
+   "url": "maxexp.json",
+   "md5": "3127952ae6ff299a456e85fbd7e1c55c",
+   "bytes": 1461
+  },
+  "model_pick.json": {
+   "url": "model_pick.json",
+   "md5": "56e0edf63668ba0778d4fefa8caf082f",
+   "bytes": 1595
+  },
+  "names.json": {
+   "url": "names.json",
+   "md5": "5e3d2d81093b940720237fd0053f227b",
+   "bytes": 122155
+  },
+  "param_fp.json": {
+   "url": "param_fp.json",
+   "md5": "e144e2ade97a4ae41e51530c2549be8c",
+   "bytes": 358
+  },
+  "pi.json": {
+   "url": "pi.json",
+   "md5": "5b9c11ad13ffed7b93757342d68538b6",
+   "bytes": 3709
+  },
+  "pick.json": {
+   "url": "pick.json",
+   "md5": "191479a579cdfd703ea7dc3c3f88b8ba",
+   "bytes": 51132
+  },
+  "pick_strict.json": {
+   "url": "pick_strict.json",
+   "md5": "767812eb923cab25ede6f2072dc47cc0",
+   "bytes": 51327
+  },
+  "prof.txt": {
+   "url": "prof.txt",
+   "md5": "4c09bcf33b105c215b2dbd2db70a48cd",
+   "bytes": 77835
+  },
+  "profiles_zigzag.json": {
+   "url": "profiles_zigzag.json",
+   "md5": "01de485e9f67679126fc0f69129fe31a",
+   "bytes": 2853686
+  },
+  "pullback.json": {
+   "url": "pullback.json",
+   "md5": "527a1829043f9669ff5ee9e43da22ff0",
+   "bytes": 4415
+  },
+  "regime.json": {
+   "url": "regime.json",
+   "md5": "e1dcc0d86ee322cacf31f7b279af2680",
+   "bytes": 152,
+   "asof": "20261225"
+  },
+  "scan_cand.json": {
+   "url": "scan_cand.json",
+   "md5": "a84805cd2e37a1931c851937f3051632",
+   "bytes": 81474
+  },
+  "seats.json": {
+   "url": "seats.json",
+   "md5": "902542e6d23b698567675143a531491e",
+   "bytes": 22247,
+   "asof": "2026-12-25"
+  },
+  "shouyin.json": {
+   "url": "shouyin.json",
+   "md5": "77c9ef16d42da9d9030cd8f2137e05e3",
+   "bytes": 1157
+  },
+  "snapshot_date.txt": {
+   "url": "snapshot_date.txt",
+   "md5": "ce32d85e09e8962ca1fe337b63cfcfae",
+   "bytes": 9
+  },
+  "stock_net_strict.json": {
+   "url": "stock_net_strict.json",
+   "md5": "5dc8fcee27ce7e0ce8b26b60eb2faca8",
+   "bytes": 1627917
+  },
+  "stock_net_zigzag.json": {
+   "url": "stock_net_zigzag.json",
+   "md5": "dde4a845a45c43d53836faa4c27c3122",
+   "bytes": 1853772
+  },
+  "stockflow.json": {
+   "url": "stockflow.json",
+   "md5": "b8693de1a951bf90ae4f73a7221e1c33",
+   "bytes": 115734
+  },
+  "strong_daily.json": {
+   "url": "strong_daily.json",
+   "md5": "5b71aded7a0a293b4ef1b0e678e551ea",
+   "bytes": 237217,
+   "asof": "20261225"
+  },
+  "strong_overlay.json": {
+   "url": "strong_overlay.json",
+   "md5": "7f3a6ed0a8c968c85a18544fd766622e",
+   "bytes": 2666,
+   "asof": "20261216"
+  },
+  "strong_track.json": {
+   "url": "strong_track.json",
+   "md5": "39663ce6d2be00fb2d572c174f0e6b04",
+   "bytes": 245733
+  },
+  "tomorrow_track.json": {
+   "url": "tomorrow_track.json",
+   "md5": "7557eda2508d72c038aa76cec86ce02d",
+   "bytes": 28706
+  },
+  "universe.json": {
+   "url": "universe.json",
+   "md5": "8e37ae7cad75cad9f5928f18da605692",
+   "bytes": 121602
+  },
+  "volscore.json": {
+   "url": "volscore.json",
+   "md5": "019dac3db2ea2629afde2397a3b622f3",
+   "bytes": 392
+  },
+  "wr_strict.json": {
+   "url": "wr_strict.json",
+   "md5": "869a97cb9f651d68210481de9a82d8b5",
+   "bytes": 49050
+  },
+  "wr_zigzag.json": {
+   "url": "wr_zigzag.json",
+   "md5": "84f0765b8cbe9896df98b32162cda60b",
+   "bytes": 48985
+  },
+  "wrtable.json": {
+   "url": "wrtable.json",
+   "md5": "3ba960085a6ebd1a334bd34b080c3ea7",
+   "bytes": 3017
+  }
+ }
+}
