@@ -1,0 +1,170 @@
+{
+ "gen_time": "2026-12-11 20:30:15",
+ "asof": "20261211",
+ "ver": 1,
+ "src": "chanlun-phone/push_to_pc",
+ "tables": {
+  "board.json": {
+   "url": "board.json",
+   "md5": "4f73e5179e588ebdbf8a920129e5f428",
+   "bytes": 131401
+  },
+  "boardflow.json": {
+   "url": "boardflow.json",
+   "md5": "0a8d025e1de43a7e73c28df3050a1cfa",
+   "bytes": 19550,
+   "asof": "20261211"
+  },
+  "boardhot.json": {
+   "url": "boardhot.json",
+   "md5": "f43b0c5bc0fdee14704e2ff4db9d13ba",
+   "bytes": 57898,
+   "asof": "20261211"
+  },
+  "bucket_alpha.json": {
+   "url": "bucket_alpha.json",
+   "md5": "32a0a50859a80713d76162dc64d30d02",
+   "bytes": 12921
+  },
+  "bucket_alpha_strict.json": {
+   "url": "bucket_alpha_strict.json",
+   "md5": "13f507c1680e9f867b7f28ff0b69e312",
+   "bytes": 13049
+  },
+  "chain.json": {
+   "url": "chain.json",
+   "md5": "bc8d619ee049d03c7e1fb2c6dad30ad4",
+   "bytes": 1221
+  },
+  "idx.json": {
+   "url": "idx.json",
+   "md5": "7128981073fc87f1ba61448b3c2ca520",
+   "bytes": 643
+  },
+  "lcb.json": {
+   "url": "lcb.json",
+   "md5": "5e5e15e71e08da3ddb2625ccda2ba1a9",
+   "bytes": 4063,
+   "asof": "20261127"
+  },
+  "lhb.json": {
+   "url": "lhb.json",
+   "md5": "50ad3607d1f6ee3d9687f7dd5043525c",
+   "bytes": 44388,
+   "asof": "2026-12-11"
+  },
+  "lhb5.json": {
+   "url": "lhb5.json",
+   "md5": "14a51c5e03508735c46f61eb490214f9",
+   "bytes": 116006,
+   "asof": "20261211"
+  },
+  "maxexp.json": {
+   "url": "maxexp.json",
+   "md5": "3127952ae6ff299a456e85fbd7e1c55c",
+   "bytes": 1461
+  },
+  "model_pick.json": {
+   "url": "model_pick.json",
+   "md5": "56e0edf63668ba0778d4fefa8caf082f",
+   "bytes": 1595
+  },
+  "names.json": {
+   "url": "names.json",
+   "md5": "5e3d2d81093b940720237fd0053f227b",
+   "bytes": 122155
+  },
+  "param_fp.json": {
+   "url": "param_fp.json",
+   "md5": "59074c3698bd4750372d6132f1abea69",
+   "bytes": 358
+  },
+  "pi.json": {
+   "url": "pi.json",
+   "md5": "5b9c11ad13ffed7b93757342d68538b6",
+   "bytes": 3709
+  },
+  "pick.json": {
+   "url": "pick.json",
+   "md5": "31b183c0ecc2c2b14bdeb663018a494d",
+   "bytes": 35289
+  },
+  "pick_strict.json": {
+   "url": "pick_strict.json",
+   "md5": "be8dc17fffc5956256b0c605951351e7",
+   "bytes": 22582
+  },
+  "prof.txt": {
+   "url": "prof.txt",
+   "md5": "4c09bcf33b105c215b2dbd2db70a48cd",
+   "bytes": 77835
+  },
+  "profiles_zigzag.json": {
+   "url": "profiles_zigzag.json",
+   "md5": "64213736914957e8e82eac11c4339c89",
+   "bytes": 2855744
+  },
+  "regime.json": {
+   "url": "regime.json",
+   "md5": "686dc7cb7b8c9761cedc027a96ac8222",
+   "bytes": 152,
+   "asof": "20261211"
+  },
+  "scan_cand.json": {
+   "url": "scan_cand.json",
+   "md5": "a84805cd2e37a1931c851937f3051632",
+   "bytes": 81474
+  },
+  "seats.json": {
+   "url": "seats.json",
+   "md5": "f929c5a8f5a32e00b1677282151c561c",
+   "bytes": 22095,
+   "asof": "2026-12-11"
+  },
+  "snapshot_date.txt": {
+   "url": "snapshot_date.txt",
+   "md5": "aafe00702b56fb0040d76005c14c7014",
+   "bytes": 9
+  },
+  "stock_net_strict.json": {
+   "url": "stock_net_strict.json",
+   "md5": "5e66c94118d71a2abee9f605af9c461b",
+   "bytes": 1962208
+  },
+  "stock_net_zigzag.json": {
+   "url": "stock_net_zigzag.json",
+   "md5": "48b1c7ac8947154cce93cfc8713bbfc4",
+   "bytes": 1944421
+  },
+  "stockflow.json": {
+   "url": "stockflow.json",
+   "md5": "60c9a77b419374bf7972b686aabf63cf",
+   "bytes": 112995
+  },
+  "universe.json": {
+   "url": "universe.json",
+   "md5": "8e37ae7cad75cad9f5928f18da605692",
+   "bytes": 121602
+  },
+  "volscore.json": {
+   "url": "volscore.json",
+   "md5": "019dac3db2ea2629afde2397a3b622f3",
+   "bytes": 392
+  },
+  "wr_strict.json": {
+   "url": "wr_strict.json",
+   "md5": "8986121ea1f6bd6d262448a47ae3f634",
+   "bytes": 52038
+  },
+  "wr_zigzag.json": {
+   "url": "wr_zigzag.json",
+   "md5": "6cfb322adcda1d029b60f9f9695b39e6",
+   "bytes": 51899
+  },
+  "wrtable.json": {
+   "url": "wrtable.json",
+   "md5": "3ba960085a6ebd1a334bd34b080c3ea7",
+   "bytes": 3017
+  }
+ }
+}
